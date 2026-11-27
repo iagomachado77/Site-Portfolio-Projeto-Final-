@@ -1,4 +1,3 @@
-// Navegação e easter egg — JavaScript puro, sem dependências.
 function rolarParaSecao(evento) {
   const link = evento.currentTarget;
   const destino = document.querySelector(link.getAttribute("href"));
